@@ -1,11 +1,11 @@
 # OH-23G Raven for DCS World
 
+![Hiller OH-23G Raven for DCS World, parked on a mountain airfield at sunrise.](art/raven-field-guide.jpg)
+
 **[Current public preview: 0.5.0 RC3](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.5.0-rc3-public)**  
 Free for Windows · Single-player · 494 MB download · 839 MB installed
 
 [Download the mod ZIP](https://github.com/actionsf/oh-23g-raven/releases/download/v0.5.0-rc3-public/OH-23G-Raven-0.5.0-rc3-public.zip) · [Pilot Guide (PDF)](https://github.com/actionsf/oh-23g-raven/releases/download/v0.5.0-rc3-public/OH-23G-Raven-0.5.0-RC3-Pilot-Guide.pdf) · [Release notes and checksums](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.5.0-rc3-public)
-
-![Hiller OH-23G Raven for DCS World, parked on a mountain airfield at sunrise.](art/raven-field-guide.jpg)
 
 The OH-23G Raven is an independent, unarmed helicopter add-on by **ActionZach**, based on Army airframe 62-3791. RC3 brings earlier cyclic response, a smoother transition into forward flight, and engine and rotor audio that responds to load. The 0.5-series wear and fault features carry forward. This repository hosts downloads and release notes.
 
