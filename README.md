@@ -14,8 +14,8 @@ The OH-23G Raven is an unarmed, single-player helicopter add-on by **ActionZach*
 
 The installed module’s **Doc** folder contains the guide and credits. For feedback, [join Discussions](https://github.com/actionsf/oh-23g-raven/discussions) or contact ActionZach at zeffer123@gmail.com.
 
-![A raven soaring above a winding river in a mountain valley.](art/valley.jpg)
+![A black raven looks toward the Hiller OH-23G parked on the sunlit apron.](art/valley.jpg)
 
-*The cover features the RC2 model. Both images are artwork created outside DCS.*
+*Both illustrations feature the RC2 model and were created outside DCS.*
 
 Game simulation only. **THIS MATERIAL IS NOT MADE OR SUPPORTED BY EAGLE DYNAMICS SA.**
