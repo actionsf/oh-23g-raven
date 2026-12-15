@@ -1,8 +1,6 @@
 # OH-23G Raven for DCS World
 
-![Illustrated OH-23G Raven with a bubble canopy and open tail boom above the Caucasus foothills.](art/raven-field-guide.jpg)
-
-*AI-assisted cover illustration*
+![Hiller OH-23G Raven for DCS World, parked on a mountain airfield at sunrise.](art/raven-field-guide.jpg)
 
 **[Download the 0.4.0 RC2 public prerelease](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.4.0-rc2-public)**  
 Free for Windows · 486.9 MB download · 823.8 MB installed
@@ -18,7 +16,6 @@ The installed module’s **Doc** folder contains the guide and credits. For feed
 
 ![A raven soaring above a winding river in a mountain valley.](art/valley.jpg)
 
-*AI-assisted key art · Both illustrations depict imagined scenes outside the game.*
+*The cover features the RC2 model. Both images are artwork created outside DCS.*
 
 Game simulation only. **THIS MATERIAL IS NOT MADE OR SUPPORTED BY EAGLE DYNAMICS SA.**
-
