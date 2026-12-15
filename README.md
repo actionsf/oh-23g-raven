@@ -10,26 +10,8 @@ Free for Windows · 486.9 MB download · 823.8 MB installed
 
 Open the PDFs separately. No extra installation is required.
 
-The OH-23G Raven is an unarmed, single-player helicopter add-on by **ActionZach**. RC2 includes an original cockpit and exterior, synthesized sound, and seven practice missions. This repository hosts downloads, release notes, and an optional updater.
+The OH-23G Raven is an unarmed, single-player helicopter add-on by **ActionZach**. RC2 includes an original cockpit and exterior, synthesized sound, and seven practice missions. This repository hosts downloads and release notes.
 
-
-## Optional Windows updater
-
-**[Download the double-click updater for RC2](https://github.com/actionsf/oh-23g-raven/releases/download/v0.4.0-rc2-public/Raven-Windows-Updater.zip).** Extract the whole ZIP, then double-click Raven Update.cmd. Press C to check, D to save a verified newer ZIP, or O to open GitHub releases. The launcher does not change Windows security settings or install the mod. If Windows blocks the package, use the [GitHub releases page](https://github.com/actionsf/oh-23g-raven/releases) instead.
-
-For command-line use, extract `Update-Raven.ps1`. [View the PowerShell source](tools/Update-Raven.ps1) separately if you want to inspect it. Review the script, then open PowerShell in the folder where you saved it. To check for a newer preview than RC2:
-
-```powershell
-.\Update-Raven.ps1 -InstalledTag v0.4.0-rc2-public
-```
-
-To download the next preview to a separate `Raven Updates` folder after checking its size and SHA-256:
-
-```powershell
-.\Update-Raven.ps1 -InstalledTag v0.4.0-rc2-public -Download
-```
-
-Use your actual GitHub release tag after updating. Omit `-InstalledTag` to check or fetch the newest eligible package without comparing it to an installed version. Add `-Channel stable` to exclude prereleases. The updater checks published releases with a matching Raven ZIP, not commits, PDFs, or GitHub-generated source archives. Nothing runs in the background and nothing installs automatically. For installation or rollback, follow the release notes; keep your old ZIP and back up your existing mod folder before replacing it. If Windows marks the downloaded script as blocked, review it and use the file's Properties > Unblock if you trust it; do not change your system-wide execution policy.
 
 ## First flight
 
