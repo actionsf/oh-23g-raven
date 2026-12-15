@@ -16,6 +16,8 @@ The installed module’s **Doc** folder contains the guide and credits. For feed
 
 ![A raven glides over a sunlit river bend. Farther back, the Hiller OH-23G banks toward the same clearing.](art/valley.jpg)
 
+**Two Ravens. One opportunity.**
+
 *Both illustrations feature the RC2 model and were created outside DCS.*
 
 Game simulation only. **THIS MATERIAL IS NOT MADE OR SUPPORTED BY EAGLE DYNAMICS SA.**
