@@ -1,11 +1,24 @@
 # OH-23G Raven for DCS World
 
-An unarmed, single-player helicopter add-on by **ActionZach**. This repository hosts downloads and release notes, not source code.
+![Illustrated OH-23G Raven with a bubble canopy and open tail boom above the Caucasus foothills.](art/raven-field-guide.jpg)
 
-**[Download the 0.4.0 RC2 public prerelease](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.4.0-rc2-public)**
+*AI-assisted cover illustration*
 
-Creator contact: zeffer123@gmail.com
+**[Download the 0.4.0 RC2 public prerelease](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.4.0-rc2-public)**  
+Free for Windows · 486.9 MB download · 823.8 MB installed
 
-**THIS MATERIAL IS NOT MADE OR SUPPORTED BY EAGLE DYNAMICS SA.**
+The OH-23G Raven is an unarmed, single-player helicopter add-on by **ActionZach**. RC2 includes an original cockpit and exterior, synthesized sound, and seven practice missions. This repository hosts downloads and release notes only.
 
-Free prerelease for DCS World on Windows. Game simulation only. The guide and credits are in the installed module's Doc folder.
+## First flight
+
+1. Under **Assets**, choose `OH-23G-Raven-0.4.0-rc2-public.zip`. Skip the automatic source archives. The release page includes installation instructions and `SHA256SUMS.txt`.
+2. Once installed, find **OH-23G** in **Instant Action** on Caucasus. Try **First Lift** for a short hover or **Home Circuit** for a lap around the field.
+
+The installed module’s **Doc** folder contains the guide and credits. For feedback, [join Discussions](https://github.com/actionsf/oh-23g-raven/discussions) or contact ActionZach at zeffer123@gmail.com.
+
+![A raven soaring above a winding river in a mountain valley.](art/valley.jpg)
+
+*AI-assisted key art · Both illustrations depict imagined scenes outside the game.*
+
+Game simulation only. **THIS MATERIAL IS NOT MADE OR SUPPORTED BY EAGLE DYNAMICS SA.**
+
