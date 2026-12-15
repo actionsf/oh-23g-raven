@@ -15,7 +15,7 @@ The OH-23G Raven is an unarmed, single-player helicopter add-on by **ActionZach*
 
 ## Optional Windows updater
 
-[Download the PowerShell updater](https://github.com/actionsf/oh-23g-raven/raw/refs/heads/main/tools/Update-Raven.ps1) and save it as `Update-Raven.ps1`. Review the script, then open PowerShell in the folder where you saved it. To check for a newer preview than RC2:
+[Download the Windows updater ZIP](https://github.com/actionsf/oh-23g-raven/releases/download/v0.4.0-rc2-public/Raven-Windows-Updater.zip) and extract `Update-Raven.ps1`. [View the PowerShell source](tools/Update-Raven.ps1) separately if you want to inspect it. Review the script, then open PowerShell in the folder where you saved it. To check for a newer preview than RC2:
 
 ```powershell
 .\Update-Raven.ps1 -InstalledTag v0.4.0-rc2-public
