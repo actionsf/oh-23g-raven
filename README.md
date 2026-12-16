@@ -2,32 +2,24 @@
 
 ![Hiller OH-23G Raven for DCS World, parked on a mountain airfield at sunrise.](art/raven-field-guide.jpg)
 
-**[OH-23G Raven 0.5.1 · First public beta](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.5.1)**  
+**[Current public preview: 0.5.0 RC3](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.5.0-rc3-public)**  
 Free for Windows · Single-player · 494 MB download · 839 MB installed
 
-**[Download the aircraft ZIP](https://github.com/actionsf/oh-23g-raven/releases/download/v0.5.1/OH-23G-Raven-0.5.1.zip)** · [Pilot Guide](https://github.com/actionsf/oh-23g-raven/releases/download/v0.5.1/OH-23G-Raven-0.5.1-Pilot-Guide.pdf) · [Release notes](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.5.1) · [Checksums](https://github.com/actionsf/oh-23g-raven/releases/download/v0.5.1/SHA256SUMS.txt)
+[Download the mod ZIP](https://github.com/actionsf/oh-23g-raven/releases/download/v0.5.0-rc3-public/OH-23G-Raven-0.5.0-rc3-public.zip) · [Pilot Guide (PDF)](https://github.com/actionsf/oh-23g-raven/releases/download/v0.5.0-rc3-public/OH-23G-Raven-0.5.0-RC3-Pilot-Guide.pdf) · [Release notes and checksums](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.5.0-rc3-public)
 
-The OH-23G Raven is an independent, unarmed helicopter add-on by **ActionZach**, based on Army airframe 62-3791. The first beta puts the throttle and pedals in your hands by default. Try the moving trim hat, watch the engine and rotor needles as load changes, and listen for a fictional FM beacon in **Signals**.
+The OH-23G Raven is an independent, unarmed helicopter add-on by **ActionZach**, based on Army airframe 62-3791. RC3 brings earlier cyclic response, a smoother transition into forward flight, and engine and rotor audio that responds to load. The 0.5-series wear and fault features carry forward. This repository hosts downloads and release notes.
 
 ## Install and fly
 
-1. Close DCS. Move any existing Raven folder outside your active Mods directory so you can restore it later.
-2. Extract **OH-23G-Raven-0.5.1.zip** into your active DCS Saved Games profile. Check for `Mods/aircraft/OH-23G/entry.lua`. GitHub’s automatic source archives only contain this downloads page and artwork.
-3. Choose **Instant Action → OH-23G** on Caucasus. Start with **First Lift** for a hover or **Home Circuit** for a cold start. The 13-page Pilot Guide is also in the module’s Doc folder.
+1. Close DCS. If you already have the Raven, back it up outside the active DCS Saved Games profile. Replace the old folder instead of merging versions.
+2. Download the mod ZIP above, **not** GitHub’s automatic source archives. Extract into the active DCS Saved Games profile so `Mods/aircraft/OH-23G/entry.lua` sits beneath it. The guide is also included in the installed module’s `Doc` folder.
+3. Find **OH-23G** in **Instant Action** on Caucasus. Try **First Lift** for a short hover or **Home Circuit** for a lap around the field.
 
-**To reslot in Home Circuit**, pick one of four Ravens and click **OK**. When you want another attempt, press **Esc → Choose Slot** and select an unused Raven. The coach starts over at your new spot.
-
-## Beta notes and feedback
-
-Tested with DCS **2.9.33.31054.1**. Native ATC remains unresolved. The held turn met its heading goal but missed the bank variation target. Flight feel, headset setup, VR and multiplayer remain unqualified. See the [beta notes](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.5.1) for the remaining limits.
-
-Share a flight report in [GitHub Discussions](https://github.com/actionsf/oh-23g-raven/discussions). Include your DCS version, mission, controls and assists so another pilot can try the same steps.
+RC3 was checked in single-player on **DCS 2.9.33.31054.1**. Physical HOTAS feel, VR, and multiplayer aren’t qualified. If you try First Lift, share how liftoff and the transition feel, with your controls and assists, in [GitHub Discussions](https://github.com/actionsf/oh-23g-raven/discussions) or via the SKYbrary invite on the [release page](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.5.0-rc3-public).
 
 ## Previous build and extras
 
-[0.5.0 RC3 public preview](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.5.0-rc3-public) remains available for rollback. The [earlier 0.4.0 RC2 preview](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.4.0-rc2-public) is also archived.
-
-[Operator’s Manual v0.3](https://github.com/actionsf/oh-23g-raven/releases/download/v0.5.1/OH-23G-Raven-Operational-Manual-v0.3-Public.pdf) · [Kneeboard Basics](https://github.com/actionsf/oh-23g-raven/releases/download/v0.5.1/Raven-0.5.1-Kneeboard.pdf) · [The Making of a Raven](https://github.com/actionsf/oh-23g-raven/releases/download/v0.5.1/62-3791-Field-Post-History.pdf) · [Field Postcards](https://github.com/actionsf/oh-23g-raven/releases/download/v0.5.1/Raven-Field-Post-Collection.pdf)
+[0.4.0 RC2 public preview](https://github.com/actionsf/oh-23g-raven/releases/tag/v0.4.0-rc2-public) remains available as a fallback. The optional [RC2 operational manual](https://github.com/actionsf/oh-23g-raven/releases/download/v0.4.0-rc2-public/OH-23G-Raven-Operational-Manual-v0.1-Public.pdf) and [RC2 kneeboard basics](https://github.com/actionsf/oh-23g-raven/releases/download/v0.4.0-rc2-public/Raven-RC2-Kneeboard.pdf) are for 0.4.0, not the current RC3 Pilot Guide. [The making of a Raven](https://github.com/actionsf/oh-23g-raven/releases/download/v0.4.0-rc2-public/62-3791-Field-Post-History.pdf) and [field postcards](https://github.com/actionsf/oh-23g-raven/releases/download/v0.4.0-rc2-public/Raven-Field-Post-Collection.pdf) remain available separately.
 
 ![A raven glides over a sunlit river bend. Seen from behind, the Hiller OH-23G banks toward the same clearing.](art/valley.jpg?v=ccdb0c5)
 
